@@ -4,7 +4,7 @@ A field note from Orbyt Labs Research, by Justin Bartak.
 
 Author: Justin Bartak, ORCID [0009-0005-2615-3624](https://orcid.org/0009-0005-2615-3624), Wikidata [Q139551829](https://www.wikidata.org/wiki/Q139551829). Organization: Orbyt Labs, Wikidata [Q139551916](https://www.wikidata.org/wiki/Q139551916), https://www.orbytlabs.ai.
 
-Version 1.2.0, content revised 2026-11-24. Measurement version 1.1.0, collected 2026-09-17 to 2026-10-03.
+Version 1.4.0, content revised 2026-12-06. Measurement version 1.1.0, collected 2026-09-17 to 2026-10-03.
 
 Canonical page: https://www.orbytlabs.ai/research/model-upgrade-trial
 
@@ -14,7 +14,7 @@ On 2026-10-03, an agent reviewer accepted 3 of 3 reports generated with Codex co
 
 ## Measured
 
-Original comparison: 2026-09-17. Astra follow-up: 2026-10-03.
+Original comparison: 2026-09-17. Follow-up: 2026-10-03.
 
 Sample: 3 Astra follow-up attempts; the earlier comparison retains 3 runs per Sonnet model.
 
@@ -101,6 +101,8 @@ Corrections: report an error at https://www.orbytlabs.ai/contact. A corrected re
 
 ## Changelog
 
+- 1.4.0, content revised 2026-12-06 (minor): changed: measured; revision date from 2026-11-24 to 2026-12-06
+- 1.3.0, content revised 2026-11-24 (minor): changed: description
 - 1.2.0, content revised 2026-11-24 (minor): changed: revision date from 2026-10-03 to 2026-11-24
 - 1.1.0, content revised 2026-10-03 (minor): changed: published on
 - 1.0.1, content revised 2026-10-03 (patch): changed: claim; measured; method. Declared: presentation: dates rendered as ISO 8601; citation metadata added

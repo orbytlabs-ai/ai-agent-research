@@ -5,7 +5,7 @@
   "files": [
     {
       "path": "CHANGELOG.md",
-      "sha256": "829cef75e67cae2363a6e19d4718a01e19ec2db8bae31b523ccf5e90205febae"
+      "sha256": "5ac1207fd5e6aa1005677240ad646f1b62e58cc82522cac435fb3704dfe3cada"
     },
     {
       "path": "CITATION.cff",
@@ -17,11 +17,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "79cfc36ead4bc616681ccbee677e98f3ee3ae2d56612090232f34ff976aca446"
+      "sha256": "32497ddc4044416e46f6bc25e0f0db81189e0744d14954cf679ce3c1e78328a1"
     },
     {
       "path": "index.json",
-      "sha256": "a70b87baefe7b071342a42881aa6581bb0d2b1aba779dac4e767ca51a3b044a6"
+      "sha256": "939caf2496b3d345af5373959e90a31a667fe4f0eea50700e0dd79aa274311ab"
     },
     {
       "path": "notes/2026/agent-seat-completion.md",
@@ -37,7 +37,7 @@
     },
     {
       "path": "notes/2026/did-the-machine-learn.md",
-      "sha256": "5088ff26ad796c9b091edb0f19b1cbcf4de590a1d63f4beb1e033831291d1e6f"
+      "sha256": "4f9f05e1e2fbac8924eb37c230c7e85a2e33d4395432e51f8d8c341140164ce5"
     },
     {
       "path": "notes/2026/governing-self-repair.md",
@@ -49,7 +49,7 @@
     },
     {
       "path": "notes/2026/model-upgrade-trial.md",
-      "sha256": "275dfae43b8e13ac73be2417446c57677d7e705367d7676b3ae9c583e44dc1d2"
+      "sha256": "a567aae6cbf4a901f43fef9871bf2a90a87198f2d599b040d3c1899006e01831"
     },
     {
       "path": "notes/2026/single-agent-vs-team.md",
@@ -445,7 +445,7 @@
     },
     {
       "path": "topics/field-notes.md",
-      "sha256": "bdb11946bc7858f506d2b952d8cc9c58dd19fa7868909c14d7456eb0c8e37963"
+      "sha256": "3c23e7925481d91d6cf0fef138a47ee1d6502b635b90179d692f2f0789d16618"
     },
     {
       "path": "topics/papers.md",
@@ -453,7 +453,7 @@
     },
     {
       "path": "topics/preregistrations.md",
-      "sha256": "3771dc5871d1c94e5b0685042731dc344eec009756130cbc97e5c3a1f4a60c3b"
+      "sha256": "053f1b940d3368b2171de28e2ff72affa98cefeedaa0811acebc33243b005565"
     }
   ]
 }

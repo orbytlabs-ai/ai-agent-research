@@ -799,10 +799,10 @@
       "target": "research",
       "path": "notes/2026/model-upgrade-trial.md",
       "first_published": "2026-09-17",
-      "revised": "2026-11-24",
-      "version": "1.2.0",
-      "tag": "model-upgrade-trial-v1.2.0",
-      "record_sha256": "b44c0010e88ab1ed39e59b39e8e35b9d4d3decdbaa8bd825fcf0274dcdffdb49",
+      "revised": "2026-12-06",
+      "version": "1.4.0",
+      "tag": "model-upgrade-trial-v1.4.0",
+      "record_sha256": "687e5728801f7061ad08db344aa135b8cd40cb9abcb3853cb923cfa40cbb2549",
       "citation": "Bartak, J. (2026). A Model Upgrade on a Frozen Dependency Review. Orbyt Labs Research, version 1.1.0. https://www.orbytlabs.ai/research/model-upgrade-trial",
       "history": [
         {
@@ -837,12 +837,29 @@
           "changed": [
             "revision date from 2026-10-03 to 2026-11-24"
           ]
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-11-24",
+          "kind": "minor",
+          "changed": [
+            "description"
+          ]
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-12-06",
+          "kind": "minor",
+          "changed": [
+            "measured",
+            "revision date from 2026-11-24 to 2026-12-06"
+          ]
         }
       ],
       "record": {
         "title": "A Model Upgrade on a Frozen Dependency Review",
-        "description": "Astra ran the original frozen dependency review 3 times. Its agent-reviewed results sit beside the earlier Sonnet comparison, with the execution differences stated.",
-        "measured": "Original comparison: 2026-09-17. Astra follow-up: 2026-10-03.",
+        "description": "Codex configured for gpt-6-astra ran the original frozen dependency review 3 times. Its agent-reviewed results sit beside the earlier Sonnet comparison, with the execution differences stated.",
+        "measured": "Original comparison: 2026-09-17. Follow-up: 2026-10-03.",
         "claim": "On 2026-10-03, an agent reviewer accepted 3 of 3 reports generated with Codex configured for gpt-6-astra on Orbyt Labs' frozen dependency review. A subsequent trace check left execution claims unverified in 3 reports. This does not establish a model-upgrade win.",
         "sample_size": "3 Astra follow-up attempts; the earlier comparison retains 3 runs per Sonnet model",
         "collection_start": "2026-09-17",
@@ -1045,7 +1062,7 @@
         },
         "citation": "Bartak, J. (2026). A Model Upgrade on a Frozen Dependency Review. Orbyt Labs Research, version 1.1.0. https://www.orbytlabs.ai/research/model-upgrade-trial",
         "published_on": "2026-09-17",
-        "revised": "2026-11-24",
+        "revised": "2026-12-06",
         "stage": "published"
       }
     },
@@ -1237,10 +1254,10 @@
       "target": "research",
       "path": "notes/2026/did-the-machine-learn.md",
       "first_published": "2026-10-20",
-      "revised": "2026-10-20",
-      "version": "1.1.0",
-      "tag": "did-the-machine-learn-v1.1.0",
-      "record_sha256": "e1ea336f754526d4f63d3cc0392d555e13ff774d6c222f1ce8610061b16b4f80",
+      "revised": "2026-12-06",
+      "version": "1.3.0",
+      "tag": "did-the-machine-learn-v1.3.0",
+      "record_sha256": "1b9191584aafd3628aefdaa29d426bf59434000f25e61e2aef5e043e9e40e393",
       "citation": "Bartak, J. (2026). Did the Machine Learn From Its Last Failure?. Orbyt Labs Research, version 1.0.0. https://www.orbytlabs.ai/research/did-the-machine-learn",
       "history": [
         {
@@ -1256,12 +1273,30 @@
           "changed": [
             "revision date from 2026-10-08 to 2026-10-20"
           ]
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-10-20",
+          "kind": "minor",
+          "changed": [
+            "description"
+          ]
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-12-06",
+          "kind": "minor",
+          "changed": [
+            "description",
+            "measured",
+            "revision date from 2026-10-20 to 2026-12-06"
+          ]
         }
       ],
       "record": {
         "title": "Did the Machine Learn From Its Last Failure?",
-        "description": "A preregistered study of whether failures return after lessons and guards are added. The confirmatory period opens on 2026-10-18. The record holds 23 incidents in 20 failure families. 0 families have an opportunity rule marked computable.",
-        "measured": "Preregistration. Counts so far, read 2026-10-08.",
+        "description": "A preregistered study of whether failures return after lessons and guards are added. The confirmatory period opened on 2026-10-18. Exploratory-period counts, read 2026-10-08: 23 incidents in 20 failure families, and 0 families whose chances to recur the records can count yet.",
+        "measured": "Preregistration. Exploratory-period counts, read 2026-10-08.",
         "claim": "As of 2026-10-08, the record held 23 incidents in 20 failure families. Of those 20 families, 0 had an opportunity rule marked computable. The confirmatory opening date is 2026-10-18. Recurrences per opportunity in that period: NOT OBSERVED.",
         "sample_size": "23 recorded incidents in 20 failure families at Orbyt Labs",
         "collection_start": "2026-10-08",
@@ -1407,7 +1442,7 @@
         },
         "citation": "Bartak, J. (2026). Did the Machine Learn From Its Last Failure?. Orbyt Labs Research, version 1.0.0. https://www.orbytlabs.ai/research/did-the-machine-learn",
         "published_on": "2026-10-20",
-        "revised": "2026-10-20",
+        "revised": "2026-12-06",
         "stage": "preregistered"
       }
     },
