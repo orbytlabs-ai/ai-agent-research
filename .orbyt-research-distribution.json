@@ -5,11 +5,11 @@
   "files": [
     {
       "path": "CHANGELOG.md",
-      "sha256": "5ac1207fd5e6aa1005677240ad646f1b62e58cc82522cac435fb3704dfe3cada"
+      "sha256": "ae3daea9bbb45aac218ab2f512e2e29626a7db85d460ccc0147cc90dc9d5ca72"
     },
     {
       "path": "CITATION.cff",
-      "sha256": "26f3e539f070dadb2bc0a0c9c541ced9e0a123e5707d9b417b6197cb2a3961eb"
+      "sha256": "aade706c1866c0c9f84fa9df33a8d9c37cf8c92d90eff932fe848e2bf456ae64"
     },
     {
       "path": "LICENSE",
@@ -17,11 +17,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "32497ddc4044416e46f6bc25e0f0db81189e0744d14954cf679ce3c1e78328a1"
+      "sha256": "a525ee50a5dc1a3e146febb4f5ae485a14d796aea9647eb9601326892319023a"
     },
     {
       "path": "index.json",
-      "sha256": "939caf2496b3d345af5373959e90a31a667fe4f0eea50700e0dd79aa274311ab"
+      "sha256": "ecb46baa6ebc9f0406f493083dd23cb38124491bf76e9befd68827b7a30df78f"
     },
     {
       "path": "notes/2026/agent-seat-completion.md",
@@ -41,7 +41,7 @@
     },
     {
       "path": "notes/2026/governing-self-repair.md",
-      "sha256": "4a1841c91d784fc583eac389cf6776992bb866980d33fb90283b51c8c5cfeb21"
+      "sha256": "42b285fe71abe9ed4e33fd8c4536eb43c34b3b145e702d81eb0270d8f70a8b56"
     },
     {
       "path": "notes/2026/guard-harness.md",
@@ -505,11 +505,11 @@
     },
     {
       "path": "topics/papers.md",
-      "sha256": "01ddd1b30b61a18f65b71c32d920938520638b417b74db83d97f7eb3f9f9c011"
+      "sha256": "a5c461059e88d8c9201b00f144fb684fe0581cacd1bb5608c24902dc1b48329d"
     },
     {
       "path": "topics/preregistrations.md",
-      "sha256": "053f1b940d3368b2171de28e2ff72affa98cefeedaa0811acebc33243b005565"
+      "sha256": "b605db785f69760e0591f62ec3771a2ffd0c8167a3837d8b009bc8de1659401b"
     }
   ]
 }

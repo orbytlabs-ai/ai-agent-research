@@ -12,8 +12,9 @@ Browse by kind in [topics/](topics/). Every list below is newest first.
 
 | Title | Published | Version | DOI | Here |
 | --- | --- | --- | --- | --- |
-| [Governing an Agent Leadership Team: Guardrail, Kill-Switch, and Liveness Patterns from a One-Human Autonomous Organization](https://www.orbytlabs.ai/research/agent-leadership-governance) | 2026-09-03 | 1.0.1 | [10.5281/zenodo.22683647](https://doi.org/10.5281/zenodo.22683647) | repository [agent-leadership-governance](https://github.com/orbytlabs-ai/agent-leadership-governance) |
-| [Agent-Native Dataset Design: Schema, Licensing, and Distribution Patterns for LLM Retrieval](https://www.orbytlabs.ai/research/agent-native-datasets) | 2026-04-25 | 1.0.1 | [10.5281/zenodo.19754393](https://doi.org/10.5281/zenodo.19754393) | repository [agent-native-datasets](https://github.com/orbytlabs-ai/agent-native-datasets) |
+| [Growing AI: A Research Framework for Governed Capability](https://www.orbytlabs.ai/research/growing-ai-framework) | 2026-12-11 | 1.0.0 | [10.5281/zenodo.25075292](https://doi.org/10.5281/zenodo.25075292) | repository [growing-ai-framework](https://github.com/orbytlabs-ai/growing-ai-framework) |
+| [Governing an Agent Leadership Team: Guardrail, Kill-Switch, and Liveness Patterns from a One-Human Autonomous Organization](https://www.orbytlabs.ai/research/agent-leadership-governance) | 2026-09-03 | 1.0.2 | [10.5281/zenodo.22683647](https://doi.org/10.5281/zenodo.22683647) | repository [agent-leadership-governance](https://github.com/orbytlabs-ai/agent-leadership-governance) |
+| [Agent-Native Dataset Design: Schema, Licensing, and Distribution Patterns for LLM Retrieval](https://www.orbytlabs.ai/research/agent-native-datasets) | 2026-04-25 | 1.0.2 | [10.5281/zenodo.25075502](https://doi.org/10.5281/zenodo.25075502) | repository [agent-native-datasets](https://github.com/orbytlabs-ai/agent-native-datasets) |
 
 ## Field notes
 
@@ -31,7 +32,7 @@ Browse by kind in [topics/](topics/). Every list below is newest first.
 Published before any result. Each reports no finding.
 
 - [Did the Machine Learn From Its Last Failure?](https://www.orbytlabs.ai/research/did-the-machine-learn), version 1.3.0: [notes/2026/did-the-machine-learn.md](notes/2026/did-the-machine-learn.md)
-- [Governing a Self-Repairing Agent Organization](https://www.orbytlabs.ai/research/governing-self-repair), version 1.1.0: [notes/2026/governing-self-repair.md](notes/2026/governing-self-repair.md)
+- [Governing a Self-Repairing Agent Organization](https://www.orbytlabs.ai/research/governing-self-repair), version 1.2.0: [notes/2026/governing-self-repair.md](notes/2026/governing-self-repair.md)
 
 ## How to cite
 

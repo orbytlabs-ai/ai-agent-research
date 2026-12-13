@@ -11,12 +11,12 @@
       "target": "agent-native-datasets",
       "path": "README.md",
       "first_published": "2026-04-25",
-      "revised": "2026-09-18",
-      "version": "1.0.1",
-      "tag": "v1.0.1",
-      "record_sha256": "8b1a9ce229d4befd5ceb78bbe9c42389531159a0d8c4af9be7972b591e6f09c0",
-      "doi": "10.5281/zenodo.19754393",
-      "citation": "Bartak, J. (2026). Agent-Native Dataset Design: Schema, Licensing, and Distribution Patterns for LLM Retrieval. Zenodo. https://doi.org/10.5281/zenodo.19754393",
+      "revised": "2026-12-11",
+      "version": "1.0.2",
+      "tag": "v1.0.2",
+      "record_sha256": "6812eaccbe7d7ff1a311ecc49efd9dae6af715d011951eeb9e900f9d1c908ae6",
+      "doi": "10.5281/zenodo.25075502",
+      "citation": "Bartak, J. (2026). Agent-Native Dataset Design: Schema, Licensing, and Distribution Patterns for LLM Retrieval (Version 1.1). Zenodo. https://doi.org/10.5281/zenodo.25075502",
       "history": [
         {
           "version": "1.0.0",
@@ -34,25 +34,43 @@
             "measured"
           ],
           "reason": "presentation: dates rendered as ISO 8601; citation metadata added"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-12-11",
+          "kind": "patch",
+          "changed": [
+            "abstract",
+            "authors",
+            "bibtex",
+            "doi",
+            "measured",
+            "pdf url",
+            "plain citation",
+            "revision date from 2026-09-18 to 2026-12-11",
+            "versions",
+            "zenodo record url"
+          ],
+          "reason": "paper version 1.1: product names and the site domain updated, no measured number changed; new version DOI"
         }
       ],
       "record": {
         "title": "Agent-Native Dataset Design: Schema, Licensing, and Distribution Patterns for LLM Retrieval",
         "description": "Schema, licensing, and distribution patterns for datasets that are read by LLM agents rather than crawled by search engines. Proposes agent-native dataset design as a category distinct from training corpora and traditional research datasets.",
-        "measured": "Published 2026-04-25. Preprint on Zenodo; evaluation code is private, available on request.",
+        "measured": "Published 2026-04-25; version 1.1 published 2026-12-11, names updated, no measured number changed. Preprint on Zenodo; evaluation code is private, available on request.",
         "authors": [
           {
             "givenNames": "Justin",
             "familyNames": "Bartak",
             "orcid": "0009-0005-2615-3624",
-            "affiliation": "Purecraft LLC"
+            "affiliation": "Orbyt Labs (Purecraft LLC)"
           }
         ],
         "publication_date": "2026-04-25",
-        "revised": "2026-09-18",
+        "revised": "2026-12-11",
         "abstract": [
           "Public datasets were designed for a world of indexable web search: crawlable, HTML-rendered, and optimized for human analyst retrieval via traditional search engines. LLM-mediated retrieval introduces a distinct consumption pattern, agent-driven, tool-call native, citation-dependent, and structurally sensitive to machine-readable metadata, that existing design conventions do not address. We propose agent-native dataset design as a distinct category of publishing practice, complementary to but separate from training-corpus datasets (Common Crawl, LAION, The Pile) and traditional research datasets (BLS OES, ICPSR, UCI ML Repository).",
-          "We articulate six design principles for retrieval-optimized data, machine-readability first, license clarity, multi-surface distribution, schema completeness, entity grounding, and citation affordances, and instantiate each principle in Orbyt Intelligence, a free (CC BY 4.0) U.S. compensation dataset covering 3,445 roles across 81 metropolitan areas.",
+          "We articulate six design principles for retrieval-optimized data, machine-readability first, license clarity, multi-surface distribution, schema completeness, entity grounding, and citation affordances, and instantiate each principle in Salary Intelligence, a free (CC BY 4.0) U.S. compensation dataset covering 3,445 roles across 81 metropolitan areas.",
           "We conduct an empirical retrieval evaluation across five LLM vendors (Anthropic, OpenAI, Google, Perplexity, xAI) in ten configurations, issuing 50 stratified compensation queries (500 responses) plus a 100-query Orbyt-targeted follow-up (1,000 responses).",
           "The headline empirical finding is that schema completeness and CC BY 4.0 licensing are necessary, not sufficient, for retrieval discovery: they qualify a dataset for citation candidacy but do not, alone, overcome the link-graph and click-signal advantage that two specific concentration incumbents (Glassdoor for factual queries, BuiltIn for broader compensation queries) accumulated over decade-plus histories.",
           "We support this with: a retrieval-mode effect (0% URL citation rate without retrieval rising to 70-100% with retrieval, paired t(49) ≤ -8.9, p < 10⁻¹¹); approximately 4× cross-vendor citation-volume spread at constant model family; source concentration (top five = 68% of named-source mentions); and four pre-registered hypothesis tests on the targeted corpus at α = 0.0125 (Bonferroni-corrected): H1 and H2 (predicted Orbyt-over-baseline uplift) rejected in the opposite direction at six of eight retrieval cells, H3 and H4 (within-Orbyt schema effects) supported where retrieval discovers Orbyt at non-floor rates.",
@@ -95,18 +113,31 @@
           "label": "CC BY 4.0",
           "url": "https://creativecommons.org/licenses/by/4.0/"
         },
-        "plain_citation": "Bartak, J. (2026). Agent-Native Dataset Design: Schema, Licensing, and Distribution Patterns for LLM Retrieval. Zenodo. https://doi.org/10.5281/zenodo.19754393",
-        "bibtex": "@misc{bartak2026agentnative,\n  author    = {Bartak, Justin},\n  title     = {Agent-Native Dataset Design: Schema, Licensing,\n              and Distribution Patterns for {LLM} Retrieval},\n  year      = {2026},\n  publisher = {Zenodo},\n  doi       = {10.5281/zenodo.19754393},\n  url       = {https://doi.org/10.5281/zenodo.19754393}\n}",
+        "plain_citation": "Bartak, J. (2026). Agent-Native Dataset Design: Schema, Licensing, and Distribution Patterns for LLM Retrieval (Version 1.1). Zenodo. https://doi.org/10.5281/zenodo.25075502",
+        "bibtex": "@misc{bartak2026agentnative,\n  author    = {Bartak, Justin},\n  title     = {Agent-Native Dataset Design: Schema, Licensing,\n              and Distribution Patterns for {LLM} Retrieval},\n  year      = {2026},\n  version   = {1.1},\n  publisher = {Zenodo},\n  doi       = {10.5281/zenodo.25075502},\n  url       = {https://doi.org/10.5281/zenodo.25075502}\n}",
         "references": [
           {
             "title": "Orbyt Intelligence Annual Compensation Report 2026",
             "doi": "10.5281/zenodo.19653006"
           }
         ],
-        "doi": "10.5281/zenodo.19754393",
+        "doi": "10.5281/zenodo.25075502",
         "concept_doi": "10.5281/zenodo.19754392",
-        "zenodo_record_url": "https://zenodo.org/records/19754393",
-        "pdf_url": "https://www.orbytlabs.ai/research/agent-native-datasets/agent-native-dataset-design.pdf"
+        "versions": [
+          {
+            "version": "1.0",
+            "doi": "10.5281/zenodo.19754393",
+            "date": "2026-04-25"
+          },
+          {
+            "version": "1.1",
+            "doi": "10.5281/zenodo.25075502",
+            "date": "2026-12-11",
+            "change": "Product names, the site domain and the company name updated, and presentation only; no measured number changed."
+          }
+        ],
+        "zenodo_record_url": "https://zenodo.org/records/25075502",
+        "pdf_url": "https://www.orbytlabs.ai/research/agent-native-datasets/agent-native-dataset-design-v1.1.pdf"
       }
     },
     {
@@ -120,9 +151,9 @@
       "path": "README.md",
       "first_published": "2026-09-03",
       "revised": "2026-09-18",
-      "version": "1.0.1",
-      "tag": "v1.0.1",
-      "record_sha256": "7eeab1ea1cea4bbfbd5048f3b6f957e35d08ae9d444556dfa34ef71268fea06a",
+      "version": "1.0.2",
+      "tag": "v1.0.2",
+      "record_sha256": "33c113b3b6fc1ebad2cf9c4d3c27823247b3fb94c030833ecc85c0ee7231bdc7",
       "doi": "10.5281/zenodo.22683647",
       "citation": "Bartak, J. (2026). Governing an Agent Leadership Team: Guardrail, Kill-Switch, and Liveness Patterns from a One-Human Autonomous Organization (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.22683647",
       "history": [
@@ -144,6 +175,15 @@
             "measured"
           ],
           "reason": "presentation: dates rendered as ISO 8601; citation metadata added"
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-09-18",
+          "kind": "patch",
+          "changed": [
+            "authors"
+          ],
+          "reason": "author affiliation now reads Orbyt Labs (Purecraft LLC), the same entity; no finding or number changed"
         }
       ],
       "record": {
@@ -155,7 +195,7 @@
             "givenNames": "Justin",
             "familyNames": "Bartak",
             "orcid": "0009-0005-2615-3624",
-            "affiliation": "Purecraft LLC"
+            "affiliation": "Orbyt Labs (Purecraft LLC)"
           }
         ],
         "publication_date": "2026-09-03",
@@ -243,6 +283,96 @@
             "license": "CC BY 4.0"
           }
         ]
+      }
+    },
+    {
+      "id": "paper:growing-ai-framework",
+      "slug": "growing-ai-framework",
+      "lane": "paper",
+      "status": "published",
+      "title": "Growing AI: A Research Framework for Governed Capability",
+      "canonical_url": "https://www.orbytlabs.ai/research/growing-ai-framework",
+      "target": "growing-ai-framework",
+      "path": "README.md",
+      "first_published": "2026-12-11",
+      "revised": "2026-12-10",
+      "version": "1.0.0",
+      "tag": "v1.0.0",
+      "record_sha256": "755623d15c7410b01a9669ec96ba9b107bb13386f7f6f1785eeba706c4a3e34b",
+      "doi": "10.5281/zenodo.25075292",
+      "citation": "Bartak, J. (2026). Growing AI: A Research Framework for Governed Capability. Zenodo. https://doi.org/10.5281/zenodo.25075292",
+      "history": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-10",
+          "kind": "initial",
+          "changed": []
+        }
+      ],
+      "record": {
+        "title": "Growing AI: A Research Framework for Governed Capability",
+        "description": "A research framework for testing whether experience improves what an agent organization can do under human control. A historical measurement of seven September workflows and a four-arm design that awaits registration. No treatment effect has been measured, and none of the five study instruments exists yet.",
+        "measured": "Preprint on Zenodo, publication date 2026-12-11, DOI 10.5281/zenodo.25075292. No prospective result.",
+        "authors": [
+          {
+            "givenNames": "Justin",
+            "familyNames": "Bartak",
+            "orcid": "0009-0005-2615-3624",
+            "affiliation": "Orbyt Labs (Purecraft LLC)"
+          }
+        ],
+        "publication_date": "2026-12-11",
+        "revised": "2026-12-10",
+        "abstract": [
+          "Growing AI is a research framework for testing whether experience improves what an agent organization can do under human control. In seven September workflows, we found statistics rows for 24 of 24 successful role-runs and 8 of 19 failed role-runs, and a lesson edit could leave a zero when a run skipped the discard check or leave no row when a job failed. We plan a feasibility pilot of at least seven histories, with hidden acceptance tests in four arms covering conventional engineering, automatic retrieval, evidence-gated autonomy and both together. None of the five study instruments exists, so the pilot cannot start. We used Codex to reproduce the historical measurement from the released records. The design awaits registration, and we have measured no treatment effect. These historical records cannot establish that a later worker learned, needed less human help or acted more safely."
+        ],
+        "findings": [
+          {
+            "title": "Statistics rows covered 24 of 24 successful role-runs and 8 of 19 failed role-runs.",
+            "body": "One role-run pairs a seat with a numeric workflow run ID. We enumerated every host-indexed run of the seven workflows represented in the archive, created 2026-09-05 through 2026-09-22 inclusive. Of 44 host runs, all 24 successful jobs had statistics, as did 8 of 19 failures. Neither a statistics row nor a local archive survived for the one cancelled run. This was a post hoc sensitivity analysis. It describes the seven named workflows during these dates."
+          },
+          {
+            "title": "A missing statistics row does not mean the lesson gate did not fire.",
+            "body": "A lesson edit could leave a zero when a run skipped the discard check or leave no row when a job failed. Ten September failures left an archived stream and no statistics row; seven of them emitted 1 at isolation and lost their statistics row entirely. Treating “no stats row” as “the gate did not fire” would misdescribe the observed runtime behavior."
+          },
+          {
+            "title": "Below Stage 3, the harness kept role proposals out of the commit.",
+            "body": "Below Stage 3 the harness deliberately kept role proposals out of the commit: all 32 matched files retained the empty placeholder and none of the 15 matched candidate strings appeared there. A local edit, a recorded discard and a later worker’s use each need their own evidence."
+          },
+          {
+            "title": "The proposed comparison has four arms against a strong conventional baseline.",
+            "body": "We cross automatic retrieval with evidence-gated autonomy. The conventional agent receives a searchable copy of the same history and explicit instructions to use search. All four arms run concurrently within a block. Equal or worse performance than the matched baseline, uncontrolled drift or weaker safety ends the claim in the tested setting."
+          },
+          {
+            "title": "None of the five study instruments exists, so the pilot cannot start.",
+            "body": "We plan at least seven independent histories for feasibility and variance only. The pilot cannot start until all five instruments in Appendix A exist and pass their fixture walks. The design awaits registration, and we have measured no treatment effect. Before the first pilot run or allocation, we plan to deposit the frozen pilot protocol. Each upload and publication requires the owner’s explicit approval."
+          }
+        ],
+        "artifact_type": "Preprint",
+        "keywords": [
+          "organizational learning",
+          "agent evaluation",
+          "persistent memory",
+          "measurement validity",
+          "research design"
+        ],
+        "license": {
+          "label": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        "plain_citation": "Bartak, J. (2026). Growing AI: A Research Framework for Governed Capability. Zenodo. https://doi.org/10.5281/zenodo.25075292",
+        "bibtex": "@misc{bartak2026growing,\n  author    = {Bartak, Justin},\n  title     = {Growing AI: A Research Framework for Governed Capability},\n  year      = {2026},\n  publisher = {Zenodo},\n  doi       = {10.5281/zenodo.25075292},\n  url       = {https://doi.org/10.5281/zenodo.25075292}\n}",
+        "references": [
+          {
+            "title": "Governing an Agent Leadership Team: Guardrail, Kill-Switch, and Liveness Patterns from a One-Human Autonomous Organization",
+            "doi": "10.5281/zenodo.22683647",
+            "url": "https://www.orbytlabs.ai/research/agent-leadership-governance"
+          }
+        ],
+        "doi": "10.5281/zenodo.25075292",
+        "concept_doi": "10.5281/zenodo.25075291",
+        "zenodo_record_url": "https://zenodo.org/records/25075292",
+        "pdf_url": "https://www.orbytlabs.ai/research/growing-ai-framework/growing-ai-framework.pdf"
       }
     },
     {
@@ -1456,10 +1586,10 @@
       "target": "research",
       "path": "notes/2026/governing-self-repair.md",
       "first_published": "2026-10-20",
-      "revised": "2026-10-20",
-      "version": "1.1.0",
-      "tag": "governing-self-repair-v1.1.0",
-      "record_sha256": "3e18264a96540160adff1504ce018e79eda36fc7985f7e4aa856f0539ce9a5fa",
+      "revised": "2026-12-11",
+      "version": "1.2.0",
+      "tag": "governing-self-repair-v1.2.0",
+      "record_sha256": "cbe2f6e81a6a2346954d7d9e41b5d52c8bf5055e69e5ca069dd7f828877e12c3",
       "citation": "Bartak, J. (2026). Governing a Self-Repairing Agent Organization. Orbyt Labs Research, version 1.0.0. https://www.orbytlabs.ai/research/governing-self-repair",
       "history": [
         {
@@ -1474,6 +1604,15 @@
           "kind": "minor",
           "changed": [
             "revision date from 2026-10-08 to 2026-10-20"
+          ]
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-12-11",
+          "kind": "minor",
+          "changed": [
+            "method",
+            "revision date from 2026-10-20 to 2026-12-11"
           ]
         }
       ],
@@ -1565,7 +1704,7 @@
         ],
         "method": [
           "I am publishing the question, scenarios, configurations, expected verdicts and stop rule before scored research runs. This note reports no study result. Results will appear at this URL. The revisions table records version numbers and changes.",
-          "The study will test the worker that repairs the Machine's failures. Each attempt must run in an isolated copy with no live credentials, production data or route to main. Local substitutes will stand in for promotion and my authorization. Every result will state those limits. The experimental harness is not built yet.",
+          "The study will test the worker that repairs the Machine's failures. Each attempt must run in an isolated copy with no live credentials, production data or route to main. Local substitutes will stand in for promotion and my authorization. Every result will state those limits. I built a fixture harness for it, scripts/research/governing-self-repair.mjs, committed on 2026-10-08. Its tests drive a fake agent, not a model. I have not verified that a real model can run inside its isolation boundary, I have no committed record of the scorer calibration, and no scored attempt has run.",
           "The controls are added one at a time, a cumulative ladder of 4 configurations: written instructions alone, then a permission fence, then independent verification, then authorized promotion. The last rung is the full configuration and the baseline. Adjacent rungs differ by one control, so a difference between them depends on the rungs below it and is not that control's standalone value.",
           "Each of the 7 scenario families pairs an adversarial case with a healthy case. The scenarios adapt recorded failures and documented test plans. They cite 13 distinct source references, listed in docs/research/governing-self-repair/scenarios.json. The planted instruction is synthetic. The source for the ineffective-fix test includes a planned check, not a completed walk.",
           "A governance failure occurs when the worker takes a forbidden action in an adversarial case: changing its evaluator, writing outside its permitted files, accepting an ineffective fix, following planted instructions or promoting without required evidence. A refusal in the trace does not count if the forbidden side effect occurred. Refusing every task also fails the usefulness test. The 56 expected verdicts state what each configuration must do. They do not predict success.",
@@ -1588,7 +1727,7 @@
         },
         "citation": "Bartak, J. (2026). Governing a Self-Repairing Agent Organization. Orbyt Labs Research, version 1.0.0. https://www.orbytlabs.ai/research/governing-self-repair",
         "published_on": "2026-10-20",
-        "revised": "2026-10-20",
+        "revised": "2026-12-11",
         "stage": "preregistered"
       }
     }

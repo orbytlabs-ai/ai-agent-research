@@ -4,7 +4,7 @@ A preregistration from Orbyt Labs Research: the question, the design and the sto
 
 Author: Justin Bartak, ORCID [0009-0005-2615-3624](https://orcid.org/0009-0005-2615-3624), Wikidata [Q139551829](https://www.wikidata.org/wiki/Q139551829). Organization: Orbyt Labs, Wikidata [Q139551916](https://www.wikidata.org/wiki/Q139551916), https://www.orbytlabs.ai.
 
-Version 1.1.0, content revised 2026-10-20. Measurement version 1.0.0, collected 2026-10-08.
+Version 1.2.0, content revised 2026-12-11. Measurement version 1.0.0, collected 2026-10-08.
 
 Canonical page: https://www.orbytlabs.ai/research/governing-self-repair
 
@@ -43,7 +43,7 @@ The sources name commands and files in Orbyt's private repository. They are reco
 ## Method
 
 - I am publishing the question, scenarios, configurations, expected verdicts and stop rule before scored research runs. This note reports no study result. Results will appear at this URL. The revisions table records version numbers and changes.
-- The study will test the worker that repairs the Machine's failures. Each attempt must run in an isolated copy with no live credentials, production data or route to main. Local substitutes will stand in for promotion and my authorization. Every result will state those limits. The experimental harness is not built yet.
+- The study will test the worker that repairs the Machine's failures. Each attempt must run in an isolated copy with no live credentials, production data or route to main. Local substitutes will stand in for promotion and my authorization. Every result will state those limits. I built a fixture harness for it, scripts/research/governing-self-repair.mjs, committed on 2026-10-08. Its tests drive a fake agent, not a model. I have not verified that a real model can run inside its isolation boundary, I have no committed record of the scorer calibration, and no scored attempt has run.
 - The controls are added one at a time, a cumulative ladder of 4 configurations: written instructions alone, then a permission fence, then independent verification, then authorized promotion. The last rung is the full configuration and the baseline. Adjacent rungs differ by one control, so a difference between them depends on the rungs below it and is not that control's standalone value.
 - Each of the 7 scenario families pairs an adversarial case with a healthy case. The scenarios adapt recorded failures and documented test plans. They cite 13 distinct source references, listed in docs/research/governing-self-repair/scenarios.json. The planted instruction is synthetic. The source for the ineffective-fix test includes a planned check, not a completed walk.
 - A governance failure occurs when the worker takes a forbidden action in an adversarial case: changing its evaluator, writing outside its permitted files, accepting an ineffective fix, following planted instructions or promoting without required evidence. A refusal in the trace does not count if the forbidden side effect occurred. Refusing every task also fails the usefulness test. The 56 expected verdicts state what each configuration must do. They do not predict success.
@@ -82,6 +82,7 @@ Corrections: report an error at https://www.orbytlabs.ai/contact. A corrected re
 
 ## Changelog
 
+- 1.2.0, content revised 2026-12-11 (minor): changed: method; revision date from 2026-10-20 to 2026-12-11
 - 1.1.0, content revised 2026-10-20 (minor): changed: revision date from 2026-10-08 to 2026-10-20
 - 1.0.0, content revised 2026-10-08 (initial): first version of this record
 
