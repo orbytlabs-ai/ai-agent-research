@@ -5,11 +5,11 @@
   "files": [
     {
       "path": "CHANGELOG.md",
-      "sha256": "ae3daea9bbb45aac218ab2f512e2e29626a7db85d460ccc0147cc90dc9d5ca72"
+      "sha256": "8d23dbbd7e623510090b24ec56a2faf3c60d13af2e5ffb5ff64efbcec056dd95"
     },
     {
       "path": "CITATION.cff",
-      "sha256": "aade706c1866c0c9f84fa9df33a8d9c37cf8c92d90eff932fe848e2bf456ae64"
+      "sha256": "8fed3cfb56e80420773dab10f9e772ed5d77b903ad17f63d13e07eb1a5bda135"
     },
     {
       "path": "LICENSE",
@@ -17,11 +17,11 @@
     },
     {
       "path": "README.md",
-      "sha256": "a525ee50a5dc1a3e146febb4f5ae485a14d796aea9647eb9601326892319023a"
+      "sha256": "20c640982dd8c301dec5ac1569a87d7fe328714f4b16a98b6e3bb87bd503f874"
     },
     {
       "path": "index.json",
-      "sha256": "ecb46baa6ebc9f0406f493083dd23cb38124491bf76e9befd68827b7a30df78f"
+      "sha256": "4534edb1e1cd636aaf3e33daee8f3327273cf8af65212a20096e117c561fbf98"
     },
     {
       "path": "notes/2026/agent-seat-completion.md",
@@ -30,6 +30,10 @@
     {
       "path": "notes/2026/agent-token-economics.md",
       "sha256": "e7e7294fe383ea5a6bb65590c33a9937b60c85ac79e8012f314e029be18f2039"
+    },
+    {
+      "path": "notes/2026/checking-an-agents-work.md",
+      "sha256": "86312ffdffb1269eb2cff9087ed533fbd35cfdfbe577a3219046dae68cc72c06"
     },
     {
       "path": "notes/2026/confidently-wrong.md",
@@ -557,11 +561,11 @@
     },
     {
       "path": "topics/field-notes.md",
-      "sha256": "3c23e7925481d91d6cf0fef138a47ee1d6502b635b90179d692f2f0789d16618"
+      "sha256": "c5b088c591f2888f7c4a3d74c6cf3a8aced167361fcc1c9dfe675d6937fb9344"
     },
     {
       "path": "topics/papers.md",
-      "sha256": "a5c461059e88d8c9201b00f144fb684fe0581cacd1bb5608c24902dc1b48329d"
+      "sha256": "e7578d75b2538f33c0292b4e24c186ddeba260b77995e36e577ad46c994d4815"
     },
     {
       "path": "topics/preregistrations.md",
