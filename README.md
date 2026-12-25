@@ -24,7 +24,7 @@ Browse by kind in [topics/](topics/). Every list below is newest first.
 | [The Agent Said Every Check Passed](https://www.orbytlabs.ai/research/checking-an-agents-work) | 2026-12-08 | 1.1.0 | [notes/2026/checking-an-agents-work.md](notes/2026/checking-an-agents-work.md) |
 | [98 Ways the Agents Were Confidently Wrong](https://www.orbytlabs.ai/research/confidently-wrong) | 2026-11-14 | 1.2.0 | [notes/2026/confidently-wrong.md](notes/2026/confidently-wrong.md) |
 | [Every Guard Must Prove It Can Stay Silent](https://www.orbytlabs.ai/research/guard-harness) | 2026-11-14 | 1.2.0 | [notes/2026/guard-harness.md](notes/2026/guard-harness.md) |
-| [What an Agent Seat Actually Completes](https://www.orbytlabs.ai/research/agent-seat-completion) | 2026-11-12 | 1.2.0 | [notes/2026/agent-seat-completion.md](notes/2026/agent-seat-completion.md) |
+| [What an Agent Seat Actually Completes](https://www.orbytlabs.ai/research/agent-seat-completion) | 2026-11-12 | 1.3.0 | [notes/2026/agent-seat-completion.md](notes/2026/agent-seat-completion.md) |
 | [A Model Upgrade on a Frozen Dependency Review](https://www.orbytlabs.ai/research/model-upgrade-trial) | 2026-10-03 | 1.4.0 | [notes/2026/model-upgrade-trial.md](notes/2026/model-upgrade-trial.md) |
 | [The Cache-Read Tax](https://www.orbytlabs.ai/research/agent-token-economics) | 2026-09-26 | 1.1.0 | [notes/2026/agent-token-economics.md](notes/2026/agent-token-economics.md) |
 | [A Single Agent and a Research Team on Equal Ceilings](https://www.orbytlabs.ai/research/single-agent-vs-team) | 2026-09-17 | 1.1.0 | [notes/2026/single-agent-vs-team.md](notes/2026/single-agent-vs-team.md) |

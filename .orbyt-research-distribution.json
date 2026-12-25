@@ -5,7 +5,7 @@
   "files": [
     {
       "path": "CHANGELOG.md",
-      "sha256": "8d23dbbd7e623510090b24ec56a2faf3c60d13af2e5ffb5ff64efbcec056dd95"
+      "sha256": "2b234b2fc6ea1525b723d000b5a15694a464428541be9125a03332a059cfb5be"
     },
     {
       "path": "CITATION.cff",
@@ -17,15 +17,15 @@
     },
     {
       "path": "README.md",
-      "sha256": "20c640982dd8c301dec5ac1569a87d7fe328714f4b16a98b6e3bb87bd503f874"
+      "sha256": "deff00256902917f84ea89dc813ed24d2c1784e17bc13597cfc72183385b3a6e"
     },
     {
       "path": "index.json",
-      "sha256": "4534edb1e1cd636aaf3e33daee8f3327273cf8af65212a20096e117c561fbf98"
+      "sha256": "06180c1ae62f5a0d69bd1592f34998168d16974501a25837863a2d56c8b66fbf"
     },
     {
       "path": "notes/2026/agent-seat-completion.md",
-      "sha256": "a3ff0281c116295848c8484b8eea9c4a1a956c0d04d4368bca59149a55635a9c"
+      "sha256": "471a643cf7f846d5ac17e0526f273e673d43e0de52b078bb402ed5842c6a7cf0"
     },
     {
       "path": "notes/2026/agent-token-economics.md",
@@ -304,6 +304,14 @@
       "sha256": "7671249a1349def92ce996a585359f9e02c41326cc790ab75fbf86b4d6e5f7c5"
     },
     {
+      "path": "provenance/manifests/2026-12-24.json",
+      "sha256": "8a494247db4b16c95b6c93431d6228b9e65718a871a4e119fd67712f9613c2d6"
+    },
+    {
+      "path": "provenance/manifests/2026-12-25.json",
+      "sha256": "5d4dcb88a441eafbdb08d55c83ac482f48e0ceb6a09600882173feca24634a6b"
+    },
+    {
       "path": "provenance/owner.allowed_signers",
       "sha256": "cd9aff505b80b59bc82758fc60165438684028b2dbc5843a7f160ceaec0403dc"
     },
@@ -557,11 +565,19 @@
     },
     {
       "path": "provenance/stamps/2026-12-20.ots",
-      "sha256": "298b8322119ff62d0be293ff4b3c8026319f27f8ed4fc48764b5b8dde818a066"
+      "sha256": "62b7ab8722577f3ceff0d25b684b11b4ecd588f62590c3beb4bbf374d01f4236"
+    },
+    {
+      "path": "provenance/stamps/2026-12-24.ots",
+      "sha256": "e861c4cbb90eeb11316cabbcdfa3ade07a341408317359bf2decf1c3727df890"
+    },
+    {
+      "path": "provenance/stamps/2026-12-25.ots",
+      "sha256": "5acde1d1e98c662c56e1602cfd5011c5b7b8ff014fec04c66e69e90a63d0ed32"
     },
     {
       "path": "topics/field-notes.md",
-      "sha256": "c5b088c591f2888f7c4a3d74c6cf3a8aced167361fcc1c9dfe675d6937fb9344"
+      "sha256": "0c215a9358059cea82c76ffc328862e5f75569b073a20001c927cd803e984087"
     },
     {
       "path": "topics/papers.md",

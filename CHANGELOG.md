@@ -2,6 +2,7 @@
 
 Every version of every entry, newest first, by the date its content was revised (not the date it reached GitHub).
 
+- content revised 2026-12-24: What an Agent Seat Actually Completes 1.3.0 (minor): limitations; revision date from 2026-11-12 to 2026-12-24
 - content revised 2026-12-23: The Agent Said Every Check Passed 1.1.0 (minor): published on; revision date from 2026-12-21 to 2026-12-23
 - content revised 2026-12-21: The Agent Said Every Check Passed 1.0.0 (initial)
 - content revised 2026-12-21: When AI Agents Say Done: Checking Agent Reports Against Operational Records in a One-Human Organization 1.0.0 (initial)
