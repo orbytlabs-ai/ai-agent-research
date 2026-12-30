@@ -328,6 +328,10 @@
       "sha256": "11c754fa5af9085715f1e08cb6f2e86bbe3d486967fe6ed8a86315e591d033be"
     },
     {
+      "path": "provenance/manifests/2026-12-30.json",
+      "sha256": "30b456161bed28863595e84d790423bbc652c3124b75b1ec3c22a4130c03426e"
+    },
+    {
       "path": "provenance/owner.allowed_signers",
       "sha256": "cd9aff505b80b59bc82758fc60165438684028b2dbc5843a7f160ceaec0403dc"
     },
@@ -605,7 +609,11 @@
     },
     {
       "path": "provenance/stamps/2026-12-29.ots",
-      "sha256": "fc9e46c62642d18b63ef9f46e1e9b11e74f4694a89ce2122e3c465ebc289da80"
+      "sha256": "daa5c97bbf9f9533b6972a5a55c5b16ea1553ec23ec8bbcaed32efddfbf2d416"
+    },
+    {
+      "path": "provenance/stamps/2026-12-30.ots",
+      "sha256": "6e7997f8d658166fe656157a323ad3a7921ab1ea4320ac5356a0dc5e837827db"
     },
     {
       "path": "topics/field-notes.md",
